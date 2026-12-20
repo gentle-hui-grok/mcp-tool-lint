@@ -1,0 +1,18 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "mcp-tool-lint"
+version = "0.1.0"
+description = "Score MCP tool definitions: missing descriptions, undocumented params, broken schemas, confusable tools"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+mcp-tool-lint = "mcp_tool_lint.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/mcp_tool_lint"]
